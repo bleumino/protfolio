@@ -1,20 +1,15 @@
-
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <meta
-    name="description"
-    content="Explore Nghia Duc Tran's language-learning journey, including Vietnamese, English, French, Japanese, Turkish and Spanish."
-  >
-
-  <title>Languages – Nghia Duc Tran</title>
-
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <meta content="Explore Nghia Duc Tran's language-learning journey, including Vietnamese, English, French, Japanese, Turkish and Spanish." name="description"/>
+  <title>
+   Languages &ndash; Nghia Duc Tran
+  </title>
   <!-- Apply saved theme before rendering -->
   <script>
-    (function () {
+   (function () {
       try {
         const saved = localStorage.getItem('theme');
         const prefersLight = window.matchMedia(
@@ -33,438 +28,675 @@
       }
     })();
   </script>
-
-  <link
-    rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
-  >
-
-  <link rel="stylesheet" href="style.css">
-</head>
-
-<body>
-
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet"/>
+  <link href="style.css" rel="stylesheet"/>
+ </head>
+ <body>
   <!-- Navigation -->
-  <nav class="winbar" aria-label="Main navigation">
-
-    <a href="index.html" class="site-brand">
-      NGHIA DUC TRAN
+  <nav aria-label="Main navigation" class="winbar">
+   <a class="site-brand" href="index.html">
+    NGHIA DUC TRAN
+   </a>
+   <div class="winbar-links">
+    <a href="index.html#projects">
+     Projects
     </a>
-
-    <div class="winbar-links">
-      <a href="index.html#projects">Projects</a>
-      <a href="index.html#skills">Skills</a>
-      <a href="index.html#education">Education</a>
-      <a href="robotics.html">Robotics</a>
-      <a href="languages.html" aria-current="page">Languages</a>
-      <a href="index.html#contact">Contact</a>
-    </div>
-
-    <div class="theme-toggle">
-      <input type="checkbox" id="checkbox" class="checkbox">
-
-      <label for="checkbox" class="checkbox-label">
-        <span>☀️</span>
-        <span>🌙</span>
-        <span class="ball"></span>
-      </label>
-    </div>
-
+    <a href="index.html#skills">
+     Skills
+    </a>
+    <a href="index.html#education">
+     Education
+    </a>
+    <a href="robotics.html">
+     Robotics
+    </a>
+    <a aria-current="page" href="languages.html">
+     Languages
+    </a>
+    <a href="index.html#contact">
+     Contact
+    </a>
+   </div>
+   <div class="theme-toggle">
+    <input class="checkbox" id="checkbox" type="checkbox"/>
+    <label class="checkbox-label" for="checkbox">
+     <span>
+      ☀️
+     </span>
+     <span>
+      🌙
+     </span>
+     <span class="ball">
+     </span>
+    </label>
+   </div>
   </nav>
-
-
   <!-- Hero -->
   <header class="portfolio-hero language-hero">
-
-    <div class="hero-topline">
-      <span class="label">PORTFOLIO / LANGUAGES</span>
-      <span class="hero-location">A world of languages ✳</span>
-    </div>
-
-    <div class="hero-copy">
-
-      <p class="hero-eyebrow">WORDS CONNECT WORLDS</p>
-
-      <h1>
-        Beyond
-        <span class="gradient-text">Words.</span>
-      </h1>
-
-      <p class="lead">
-        Language learning is one of my favourite ways to explore
+   <div class="hero-topline">
+    <span class="label">
+     PORTFOLIO / LANGUAGES
+    </span>
+    <span class="hero-location">
+     A world of languages ✳
+    </span>
+   </div>
+   <div class="hero-copy">
+    <p class="hero-eyebrow">
+     WORDS CONNECT WORLDS
+    </p>
+    <h1>
+     Beyond
+     <span class="gradient-text">
+      Words.
+     </span>
+    </h1>
+    <p class="lead">
+     Language learning is one of my favourite ways to explore
         different cultures, perspectives and ways of thinking.
         Here's a look at the languages I speak and the ones
         I'm currently learning.
-      </p>
-
-    </div>
-
-    <div class="hero-details">
-      <span>6 Languages</span>
-      <span>Multilingualism</span>
-      <span>Independent Learning</span>
-      <span>Cultural Exploration</span>
-    </div>
-
-    <div class="hero-actions">
-      <a href="#languages" class="hero-link">
-        Explore my languages <span aria-hidden="true">↓</span>
-      </a>
-
-      <a href="index.html" class="hero-secondary">
-        Back to portfolio ↗
-      </a>
-    </div>
-
-    <span class="hero-decoration hero-decoration-one"
-      aria-hidden="true">✳</span>
-    <span class="hero-decoration hero-decoration-two"
-      aria-hidden="true">✦</span>
-
-    <div class="hero-bottom-note">
-      <span>LANGUAGE IS A JOURNEY</span>
-      <span>ALWAYS LEARNING ↗</span>
-    </div>
-
-  </header>
-
-
-  <!-- Language Overview -->
-  <section id="languages">
-
-    <div class="section-intro">
-      <p class="label">01 / My Languages</p>
-      <h2>Language Portfolio</h2>
-
-      <p class="small-text">
-        From languages I grew up speaking to those I've picked up
-        through independent study, each represents a different
-        part of my learning journey.
-      </p>
-    </div>
-
-    <div class="language-grid">
-
-      <!-- Vietnamese -->
-      <article class="card language-card native-language">
-
-        <div class="language-card-top">
-          <span class="language-symbol">Vi</span>
-          <span class="language-status">Native</span>
-        </div>
-
-        <p class="language-native-name">Tiếng Việt</p>
-
-        <h3>Vietnamese</h3>
-
-        <p>
-          One of my native languages.
-        </p>
-
-        <div class="language-meta">
-          <span>Native proficiency</span>
-          <span>01</span>
-        </div>
-
-      </article>
-
-
-      <!-- English -->
-      <article class="card language-card native-language">
-
-        <div class="language-card-top">
-          <span class="language-symbol">En</span>
-          <span class="language-status">Bilingual</span>
-        </div>
-
-        <p class="language-native-name">English</p>
-
-        <h3>English</h3>
-
-        <p>
-          A language I use fluently in everyday life and academic settings.
-        </p>
-
-        <div class="language-meta">
-          <span>Native-level proficiency</span>
-          <span>02</span>
-        </div>
-
-      </article>
-
-
-      <!-- French -->
-      <article class="card language-card learning-language">
-
-        <div class="language-card-top">
-          <span class="language-symbol">Fr</span>
-          <span class="language-status">B1</span>
-        </div>
-
-        <p class="language-native-name">Français</p>
-
-        <h3>French</h3>
-
-        <p>
-          Intermediate. Developing my listening comprehension,
-          vocabulary and ability to communicate naturally.
-        </p>
-
-        <div class="language-meta">
-          <span>CEFR · Intermediate</span>
-          <span>03</span>
-        </div>
-
-      </article>
-
-
-      <!-- Japanese -->
-      <article class="card language-card learning-language">
-
-        <div class="language-card-top">
-          <span class="language-symbol">日</span>
-          <span class="language-status">N5</span>
-        </div>
-
-        <p class="language-native-name">日本語</p>
-
-        <h3>Japanese</h3>
-
-        <p>
-          Beginner. Building my foundations in vocabulary,
-          grammar and the Japanese writing systems.
-        </p>
-
-        <div class="language-meta">
-          <span>JLPT N5 level</span>
-          <span>04</span>
-        </div>
-
-      </article>
-
-
-      <!-- Turkish -->
-      <article class="card language-card learning-language">
-
-        <div class="language-card-top">
-          <span class="language-symbol">Tr</span>
-          <span class="language-status">A1</span>
-        </div>
-
-        <p class="language-native-name">Türkçe</p>
-
-        <h3>Turkish</h3>
-
-        <p>
-          Beginner. Exploring Turkish grammar, pronunciation
-          and everyday expressions.
-        </p>
-
-        <div class="language-meta">
-          <span>CEFR · Beginner</span>
-          <span>05</span>
-        </div>
-
-      </article>
-
-
-      <!-- Spanish -->
-      <article class="card language-card learning-language">
-
-        <div class="language-card-top">
-          <span class="language-symbol">Es</span>
-          <span class="language-status">A1</span>
-        </div>
-
-        <p class="language-native-name">Español</p>
-
-        <h3>Spanish</h3>
-
-        <p>
-          Beginner. Starting to develop my understanding
-          of Spanish vocabulary and basic communication.
-        </p>
-
-        <div class="language-meta">
-          <span>CEFR · Beginner</span>
-          <span>06</span>
-        </div>
-
-      </article>
-
-    </div>
-
-    <p class="language-disclaimer">
-      Proficiency levels are self-reported learning estimates
-      unless otherwise specified.
     </p>
-
+   </div>
+   <div class="hero-details">
+    <span>
+     6 Languages
+    </span>
+    <span>
+     Multilingualism
+    </span>
+    <span>
+     Independent Learning
+    </span>
+    <span>
+     Cultural Exploration
+    </span>
+   </div>
+   <div class="hero-actions">
+    <a class="hero-link" href="#languages">
+     Explore my languages
+     <span aria-hidden="true">
+      &darr;
+     </span>
+    </a>
+    <a class="hero-secondary" href="index.html">
+     Back to portfolio &nearrow;
+    </a>
+   </div>
+   <span aria-hidden="true" class="hero-decoration hero-decoration-one">
+    ✳
+   </span>
+   <span aria-hidden="true" class="hero-decoration hero-decoration-two">
+    ✦
+   </span>
+   <div class="hero-bottom-note">
+    <span>
+     LANGUAGE IS A JOURNEY
+    </span>
+    <span>
+     ALWAYS LEARNING &nearrow;
+    </span>
+   </div>
+  </header>
+  <!-- Language Overview -->
+  <section class="language-journey" id="language-journey">
+   <div class="section-heading">
+    <h3>
+     My Language Journey
+    </h3>
+    <p>
+     Exploring languages, cultures and communication
+            through continuous learning.
+    </p>
+   </div>
+   <div class="language-grid">
+    <!-- FRENCH -->
+    <article class="language-card primary-language">
+     <div class="language-card-top">
+      <span class="language-label">
+       Primary Focus
+      </span>
+      <span class="language-symbol">
+       FR
+      </span>
+     </div>
+     <h4>
+      French
+     </h4>
+     <p class="language-level">
+      B1 &rarr; C2+
+     </p>
+     <div class="language-progress">
+      <div class="progress-track">
+       <div class="progress-fill" style="width: 35%">
+       </div>
+      </div>
+     </div>
+     <p class="language-description">
+      Developing advanced fluency, natural expression,
+                pronunciation and cultural understanding.
+     </p>
+     <span class="language-status">
+      Currently Learning
+     </span>
+    </article>
+    <!-- TURKISH -->
+    <article class="language-card">
+     <div class="language-card-top">
+      <span class="language-label">
+       Developing
+      </span>
+      <span class="language-symbol">
+       TR
+      </span>
+     </div>
+     <h4>
+      Turkish
+     </h4>
+     <p class="language-level">
+      A2 &rarr; B1
+     </p>
+     <div class="language-progress">
+      <div class="progress-track">
+       <div class="progress-fill" style="width: 45%">
+       </div>
+      </div>
+     </div>
+     <p class="language-description">
+      Improving listening comprehension,
+                conversational ability and everyday fluency.
+     </p>
+     <span class="language-status">
+      Currently Learning
+     </span>
+    </article>
+    <!-- JAPANESE -->
+    <article class="language-card">
+     <div class="language-card-top">
+      <span class="language-label">
+       Beginner
+      </span>
+      <span class="language-symbol">
+       JP
+      </span>
+     </div>
+     <h4>
+      Japanese
+     </h4>
+     <p class="language-level">
+      N5 &rarr; N2
+     </p>
+     <div class="language-progress">
+      <div class="progress-track">
+       <div class="progress-fill" style="width: 25%">
+       </div>
+      </div>
+     </div>
+     <p class="language-description">
+      Developing advanced fluency, natural expression,
+                pronunciation and cultural understanding.
+     </p>
+     <span class="language-status">
+      Learning
+     </span>
+    </article>
+    <!-- VIETNAMESE -->
+    <article class="language-card">
+     <div class="language-card-top">
+      <span class="language-label">
+       Heritage Language
+      </span>
+      <span class="language-symbol">
+       VN
+      </span>
+     </div>
+     <h4>
+      Vietnamese
+     </h4>
+     <p class="language-level">
+      Literacy Development
+     </p>
+     <div class="language-progress">
+      <div class="progress-track">
+       <div class="progress-fill" style="width: 15%">
+       </div>
+      </div>
+     </div>
+     <p class="language-description">
+      Developing reading and writing skills
+                while maintaining my spoken Vietnamese.
+     </p>
+     <span class="language-status">
+      Personal Goal
+     </span>
+    </article>
+    <!-- SPANISH -->
+    <article class="language-card">
+     <div class="language-card-top">
+      <span class="language-label">
+       Beginner
+      </span>
+      <span class="language-symbol">
+       ES
+      </span>
+     </div>
+     <h4>
+      Spanish
+     </h4>
+     <p class="language-level">
+      Castilian Spanish
+     </p>
+     <div class="language-progress">
+      <div class="progress-track">
+       <div class="progress-fill" style="width: 1%">
+       </div>
+      </div>
+     </div>
+     <p class="language-description">
+      Planning to explore Spanish, with a focus
+                on Castilian vocabulary and culture.
+     </p>
+     <span class="language-status">
+      Learning
+     </span>
+    </article>
+   </div>
+   <p class="journey-note">
+    Language learning is a lifelong journey.
+        There is always something new to discover.
+   </p>
   </section>
-
-
-
-<section class="language-courses">
-    <h3>Courses & Certificates</h3>
-
+  <section class="language-courses" id="learning-resources">
+   <div class="section-heading">
+    <h3>
+     Learning Resources
+    </h3>
+    <p>
+     Courses, certificates and learning resources
+           supporting my language-learning journey.
+    </p>
+   </div>
+   <!-- ================= COURSES & CERTIFICATES ================= -->
+   <div class="resource-section">
+    <h4 class="resource-heading">
+     Courses &amp; Certificates
+    </h4>
     <div class="courses-grid">
-
-        <article class="card">
-            <h4>Beginners' French: Food and Drink</h4>
-            <p class="resource-author">The Open University · OpenLearn</p>
-            <span class="tag">Completed</span>
-            <a class="course"
-               href="https://www.open.edu/openlearn/blocks/ocwstatement/statement.php?id=961&user=3491362&f=1"
-               target="_blank" rel="noopener noreferrer">
-                View Certificate ↗
-            </a>
-        </article>
-
-        <article class="card">
-            <h4>Getting Started with French 3</h4>
-            <p class="resource-author">The Open University · OpenLearn</p>
-            <span class="tag">Completed</span>
-            <a class="course"
-               href="https://www.open.edu/openlearn/blocks/ocwstatement/statement.php?id=6483&user=3491362&f=1"
-               target="_blank" rel="noopener noreferrer">
-                View Certificate ↗
-            </a>
-        </article>
-
-        <article class="card">
-            <h4>ENKI N5 Grammar Made Clear</h4>
-            <p class="resource-author">Tokini Andy · YouTube</p>
-            <span class="tag">Completed</span>
-            <a class="course" href="assets/japanese.jpg" target="_blank">
-                View Certificate ↗
-            </a>
-        </article>
-
-        <article class="card">
-            <h4>Turkish Grammar</h4>
-            <p class="resource-author">FC LangMedia · YouTube</p>
-            <span class="tag">Completed</span>
-            <a class="course" href="assets/turkish.jpg" target="_blank">
-                View Certificate ↗
-            </a>
-        </article>
-
+     <article class="card">
+      <h4>
+       Beginners' French: Food and Drink
+      </h4>
+      <p class="resource-author">
+       The Open University &middot; OpenLearn
+      </p>
+      <span class="tag">
+       French &middot; Completed
+      </span>
+      <a class="course" href="https://www.open.edu/openlearn/blocks/ocwstatement/statement.php?id=961&amp;user=3491362&amp;f=1" rel="noopener noreferrer" target="_blank">
+       View Certificate &nearrow;
+      </a>
+     </article>
+     <article class="card">
+      <h4>
+       Getting Started with French 3
+      </h4>
+      <p class="resource-author">
+       The Open University &middot; OpenLearn
+      </p>
+      <span class="tag">
+       French &middot; Completed
+      </span>
+      <a class="course" href="https://www.open.edu/openlearn/blocks/ocwstatement/statement.php?id=6483&amp;user=3491362&amp;f=1" rel="noopener noreferrer" target="_blank">
+       View Certificate &nearrow;
+      </a>
+     </article>
+     <article class="card">
+      <h4>
+       ENKI N5 Grammar Made Clear
+      </h4>
+      <p class="resource-author">
+       Tokini Andy &middot; YouTube
+      </p>
+      <span class="tag">
+       Japanese &middot; Completed
+      </span>
+      <a class="course" href="assets/japanese.jpg" rel="noopener noreferrer" target="_blank">
+       View Certificate &nearrow;
+      </a>
+     </article>
+     <article class="card">
+      <h4>
+       Turkish Grammar
+      </h4>
+      <p class="resource-author">
+       FC LangMedia &middot; YouTube
+      </p>
+      <span class="tag">
+       Turkish &middot; Completed
+      </span>
+      <a class="course" href="assets/turkish.jpg" rel="noopener noreferrer" target="_blank">
+       View Certificate &nearrow;
+      </a>
+     </article>
     </div>
-</section>
-
+   </div>
+   <!-- ================= FRENCH ================= -->
+   <div class="resource-section">
+    <h4 class="resource-heading">
+     French
+    </h4>
+    <div class="courses-grid">
+     <article class="card">
+      <h4>
+       Easy French
+      </h4>
+      <p class="resource-author">
+       YouTube Channel
+      </p>
+      <span class="tag">
+       French
+      </span>
+      <a class="youtube" href="https://www.youtube.com/@EasyFrench" rel="noopener noreferrer" target="_blank">
+       View Channel &nearrow;
+      </a>
+     </article>
+     <article class="card">
+      <h4>
+       The Perfect French with Dylane
+      </h4>
+      <p class="resource-author">
+       YouTube Channel
+      </p>
+      <span class="tag">
+       French
+      </span>
+      <a class="youtube" href="https://www.youtube.com/@TheperfectfrenchwithDylane" rel="noopener noreferrer" target="_blank">
+       View Channel &nearrow;
+      </a>
+     </article>
+     <article class="card">
+      <h4>
+       French Mornings with Elisa
+      </h4>
+      <p class="resource-author">
+       YouTube Channel
+      </p>
+      <span class="tag">
+       French
+      </span>
+      <a class="youtube" href="https://www.youtube.com/@FrenchmorningswithElisa" rel="noopener noreferrer" target="_blank">
+       View Channel &nearrow;
+      </a>
+     </article>
+     <article class="card">
+      <h4>
+       Fanny - French Teacher
+      </h4>
+      <p class="resource-author">
+       YouTube Channel
+      </p>
+      <span class="tag">
+       French
+      </span>
+      <a class="youtube" href="https://www.youtube.com/@fanny.in.french" rel="noopener noreferrer" target="_blank">
+       View Channel &nearrow;
+      </a>
+     </article>
+     <article class="card">
+      <h4>
+       Learn To French
+      </h4>
+      <p class="resource-author">
+       YouTube Channel
+      </p>
+      <span class="tag">
+       French
+      </span>
+      <a class="youtube" href="https://www.youtube.com/@LearnToFrench" rel="noopener noreferrer" target="_blank">
+       View Channel &nearrow;
+      </a>
+     </article>
+     <article class="card">
+      <h4>
+       FrenchPod101
+      </h4>
+      <p class="resource-author">
+       YouTube Channel
+      </p>
+      <span class="tag">
+       French
+      </span>
+      <a class="youtube" href="https://www.youtube.com/@frenchpod101" rel="noopener noreferrer" target="_blank">
+       View Channel &nearrow;
+      </a>
+     </article>
+    </div>
+   </div>
+   <!-- ================= JAPANESE ================= -->
+   <div class="resource-section">
+    <h4 class="resource-heading">
+     Japanese
+    </h4>
+    <div class="courses-grid">
+     <article class="card">
+      <h4>
+       ToKini Andy
+      </h4>
+      <p class="resource-author">
+       YouTube Channel
+      </p>
+      <span class="tag">
+       Japanese
+      </span>
+      <a class="youtube" href="https://www.youtube.com/@ToKiniAndy" rel="noopener noreferrer" target="_blank">
+       View Channel &nearrow;
+      </a>
+     </article>
+     <article class="card">
+      <h4>
+       Japanese Ammo with Misa
+      </h4>
+      <p class="resource-author">
+       YouTube Channel
+      </p>
+      <span class="tag">
+       Japanese
+      </span>
+      <a class="youtube" href="https://www.youtube.com/@JapaneseAmmowithMisa" rel="noopener noreferrer" target="_blank">
+       View Channel &nearrow;
+      </a>
+     </article>
+     <article class="card">
+      <h4>
+       Japanese for Daily Life in Japan
+      </h4>
+      <p class="resource-author">
+       HH Japan Needs
+      </p>
+      <span class="tag">
+       Japanese
+      </span>
+      <a class="youtube" href="https://hh-japaneeds.com/courses/japanese-for-daily-life-in-japan/" rel="noopener noreferrer" target="_blank">
+       View Course &nearrow;
+      </a>
+     </article>
+    </div>
+   </div>
+   <!-- ================= TURKISH ================= -->
+   <div class="resource-section">
+    <h4 class="resource-heading">
+     Turkish
+    </h4>
+    <div class="courses-grid">
+     <article class="card">
+      <h4>
+       FC LangMedia
+      </h4>
+      <p class="resource-author">
+       YouTube Channel
+      </p>
+      <span class="tag">
+       Turkish
+      </span>
+      <a class="youtube" href="https://www.youtube.com/@FCLangMedia" rel="noopener noreferrer" target="_blank">
+       View Channel &nearrow;
+      </a>
+     </article>
+     <article class="card">
+      <h4>
+       Easy Turkish
+      </h4>
+      <p class="resource-author">
+       YouTube Channel
+      </p>
+      <span class="tag">
+       Turkish
+      </span>
+      <a class="youtube" href="https://www.youtube.com/@EasyTurkish" rel="noopener noreferrer" target="_blank">
+       View Channel &nearrow;
+      </a>
+     </article>
+    </div>
+   </div>
+   <!-- ================= SPANISH ================= -->
+   <div class="resource-section">
+    <h4 class="resource-heading">
+     Spanish
+    </h4>
+    <div class="courses-grid">
+     <article class="card">
+      <h4>
+       Dreaming Spanish
+      </h4>
+      <p class="resource-author">
+       YouTube Channel
+      </p>
+      <span class="tag">
+       Spanish
+      </span>
+      <a class="youtube" href="https://www.youtube.com/@DreamingSpanish" rel="noopener noreferrer" target="_blank">
+       View Channel &nearrow;
+      </a>
+     </article>
+     <article class="card">
+      <h4>
+       Spanish After Hours
+      </h4>
+      <p class="resource-author">
+       YouTube Channel
+      </p>
+      <span class="tag">
+       Spanish
+      </span>
+      <a class="youtube" href="https://www.youtube.com/@spanishafterhours" rel="noopener noreferrer" target="_blank">
+       View Channel &nearrow;
+      </a>
+     </article>
+    </div>
+   </div>
+  </section>
   <!-- Learning Journey -->
   <section id="journey">
-
-    <div class="section-intro">
-      <p class="label">02 / The Process</p>
-      <h2>My Language Journey</h2>
-
-      <p class="small-text">
-        I enjoy approaching language learning as a long-term
+   <div class="section-intro">
+    <p class="label">
+     02 / The Process
+    </p>
+    <h2>
+     My Language Journey
+    </h2>
+    <p class="small-text">
+     I enjoy approaching language learning as a long-term
         process rather than simply memorising vocabulary.
-      </p>
-    </div>
-
-    <div class="journey-grid">
-
-      <article class="card journey-card">
-
-        <span class="journey-icon">01</span>
-
-        <h3>Listening</h3>
-
-        <p>
-          Getting familiar with natural speech, pronunciation,
+    </p>
+   </div>
+   <div class="journey-grid">
+    <article class="card journey-card">
+     <span class="journey-icon">
+      01
+     </span>
+     <h3>
+      Listening
+     </h3>
+     <p>
+      Getting familiar with natural speech, pronunciation,
           accents and everyday expressions through native content.
-        </p>
-
-      </article>
-
-
-      <article class="card journey-card">
-
-        <span class="journey-icon">02</span>
-
-        <h3>Understanding</h3>
-
-        <p>
-          Exploring grammar, sentence structures and vocabulary
+     </p>
+    </article>
+    <article class="card journey-card">
+     <span class="journey-icon">
+      02
+     </span>
+     <h3>
+      Understanding
+     </h3>
+     <p>
+      Exploring grammar, sentence structures and vocabulary
           to understand how languages actually work.
-        </p>
-
-      </article>
-
-
-      <article class="card journey-card">
-
-        <span class="journey-icon">03</span>
-
-        <h3>Practising</h3>
-
-        <p>
-          Applying what I've learned through reading, writing,
+     </p>
+    </article>
+    <article class="card journey-card">
+     <span class="journey-icon">
+      03
+     </span>
+     <h3>
+      Practising
+     </h3>
+     <p>
+      Applying what I've learned through reading, writing,
           listening and communicating.
-        </p>
-
-      </article>
-
-    </div>
-
+     </p>
+    </article>
+   </div>
   </section>
-
-
   <!-- Philosophy -->
   <section id="philosophy">
-
-    <div class="language-philosophy">
-
-      <p class="label">03 / A Personal Interest</p>
-
-      <h2>
-        Every language offers
-        <span>a different perspective.</span>
-      </h2>
-
-      <p>
-        Beyond the practical benefits, I find language learning
+   <div class="language-philosophy">
+    <p class="label">
+     03 / A Personal Interest
+    </p>
+    <h2>
+     Every language offers
+     <span>
+      a different perspective.
+     </span>
+    </h2>
+    <p>
+     Beyond the practical benefits, I find language learning
         interesting because it gives me an opportunity to explore
         different cultures and ways of expressing ideas.
-      </p>
-
-      <p>
-        I prefer learning independently, combining structured
+    </p>
+    <p>
+     I prefer learning independently, combining structured
         resources with real-world content such as videos,
         conversations, music and reading.
-      </p>
-
-      <p>
-        My goal isn't simply to collect languages, but to develop
+    </p>
+    <p>
+     My goal isn't simply to collect languages, but to develop
         the ability to understand and communicate in them.
-      </p>
-
-      <div class="philosophy-signature">
-        ALWAYS CURIOUS. ALWAYS LEARNING. ✳
-      </div>
-
+    </p>
+    <div class="philosophy-signature">
+     ALWAYS CURIOUS. ALWAYS LEARNING. ✳
     </div>
-
+   </div>
   </section>
-
-
   <!-- Footer -->
   <footer class="site-footer">
-
-    <p>© 2026 Nghia Duc Tran. Built with curiosity.</p>
-
-    <div>
-      <a href="index.html">Home</a>
-      <span> · </span>
-      <a href="index.html#contact">Contact</a>
-    </div>
-
+   <p>
+    &copy; 2026 Nghia Duc Tran. Built with curiosity.
+   </p>
+   <div>
+    <a href="index.html">
+     Home
+    </a>
+    <span>
+     &middot;
+    </span>
+    <a href="index.html#contact">
+     Contact
+    </a>
+   </div>
   </footer>
-
-
-  <script src="script.js"></script>
-
-</body>
+  <script src="script.js">
+  </script>
+ </body>
 </html>
