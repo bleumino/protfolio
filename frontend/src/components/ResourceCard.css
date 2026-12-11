@@ -1,0 +1,121 @@
+
+.resource-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 26px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.resource-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 16px 35px rgba(53, 72, 90, 0.1);
+  border-color: var(--blue);
+}
+
+.resource-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.resource-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 11px;
+  border-radius: 30px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  background: var(--surface-blue);
+  color: var(--blue-deep);
+}
+
+.resource-tag.mathematics {
+  background: #e5e9f8;
+  color: #6675a9;
+}
+
+.resource-tag.physics {
+  background: #f3e5dc;
+  color: #a36e51;
+}
+
+.resource-tag.electronics {
+  background: #e0eee8;
+  color: #58816d;
+}
+
+.resource-tag.programming {
+  background: #e9e2f3;
+  color: #8067a4;
+}
+
+.resource-category {
+  color: var(--text-muted);
+  font-size: 0.76rem;
+  font-weight: 600;
+}
+
+.resource-card-content {
+  flex: 1;
+}
+
+.resource-card h3 {
+  color: var(--text);
+  font-family: 'Manrope', sans-serif;
+  font-size: 1.15rem;
+  font-weight: 750;
+  line-height: 1.45;
+  margin-bottom: 9px;
+}
+
+.resource-author {
+  color: var(--blue-deep);
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.resource-description {
+  color: var(--text-muted);
+  font-size: 0.88rem;
+  line-height: 1.8;
+  margin-bottom: 24px;
+}
+
+.resource-link {
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  gap: 9px;
+  color: var(--accent);
+  font-size: 0.88rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: gap 0.25s ease;
+}
+
+.resource-link:hover {
+  gap: 15px;
+}
+
+/* Responsive adjustments */
+
+@media (max-width: 500px) {
+  .resource-card {
+    padding: 21px;
+  }
+
+  .resource-card h3 {
+    font-size: 1.05rem;
+  }
+}

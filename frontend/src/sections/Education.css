@@ -1,0 +1,84 @@
+
+.education-section {
+  padding: 100px var(--page-padding);
+}
+
+.degree-card {
+  padding: clamp(25px, 5vw, 45px);
+  border-radius: var(--radius-lg);
+  background: var(--surface-blue);
+  border: 1px solid var(--border);
+}
+
+.degree-top {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 35px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+}
+
+.degree-card h3 {
+  font-size: clamp(1.6rem, 4vw, 2.5rem);
+  letter-spacing: -0.05em;
+}
+
+.degree-specialisation {
+  margin-top: 12px;
+  font-size: 1.05rem;
+}
+
+.degree-institution {
+  margin-top: 8px;
+  color: var(--text-muted);
+}
+
+.courses-heading {
+  margin: 55px 0 20px;
+  font-size: 1.5rem;
+}
+
+.courses-list {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--border);
+}
+
+.course-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 25px;
+  padding: 25px 5px;
+  border-bottom: 1px solid var(--border);
+}
+
+.course-item h4 {
+  font-size: 1rem;
+}
+
+.course-item p {
+  margin-top: 6px;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+.course-status {
+  flex-shrink: 0;
+  padding: 6px 12px;
+  border-radius: 20px;
+  background: var(--surface);
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+@media (max-width: 600px) {
+  .course-item {
+    flex-direction: column;
+    gap: 12px;
+  }
+}

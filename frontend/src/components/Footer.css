@@ -1,0 +1,39 @@
+
+.site-footer {
+  padding: 35px var(--page-padding);
+  border-top: 1px solid var(--border);
+}
+
+.footer-inner {
+  max-width: var(--content-width);
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.footer-brand {
+  font-family: var(--heading);
+  font-size: 1.3rem;
+  font-weight: 800;
+  letter-spacing: -0.06em;
+}
+
+.footer-brand span {
+  color: var(--accent);
+}
+
+.footer-inner p,
+.footer-inner > span {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+@media (max-width: 650px) {
+  .footer-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

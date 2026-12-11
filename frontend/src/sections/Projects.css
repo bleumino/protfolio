@@ -1,0 +1,114 @@
+
+.projects-section {
+  padding: 100px var(--page-padding);
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
+  gap: 24px;
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: clamp(25px, 4vw, 40px);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-md);
+}
+
+.project-card-top {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 35px;
+  color: var(--text-muted);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.project-card h3 {
+  font-size: clamp(1.5rem, 3vw, 2.1rem);
+  letter-spacing: -0.04em;
+}
+
+.project-description {
+  margin-top: 16px;
+  color: var(--text-muted);
+}
+
+.project-card h4 {
+  margin-top: 28px;
+  font-size: 0.85rem;
+}
+
+.project-models {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 0;
+  margin: 14px 0 0;
+  list-style: none;
+}
+
+.project-models li {
+  padding: 7px 11px;
+  border-radius: 8px;
+  background: var(--surface-alt);
+  font-size: 0.78rem;
+}
+
+.project-result {
+  width: 100%;
+  margin-top: 25px;
+  padding: 15px;
+  border-radius: var(--radius-sm);
+  background: var(--surface-blue);
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.project-technologies {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 22px;
+}
+
+.project-technologies span {
+  color: var(--text-muted);
+  font-size: 0.78rem;
+}
+
+.project-technologies span:not(:last-child)::after {
+  content: ' ·';
+  margin-left: 8px;
+}
+
+.project-link {
+  margin-top: 30px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.project-link span {
+  display: inline-block;
+  transition: transform 0.2s ease;
+}
+
+.project-link:hover span {
+  transform: translate(3px, -3px);
+}
