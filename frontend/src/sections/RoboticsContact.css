@@ -1,0 +1,95 @@
+
+.robotics-contact {
+  width: 100%;
+  padding: 90px var(--page-padding);
+  scroll-margin-top: 100px;
+}
+
+.robotics-contact-inner {
+  max-width: var(--content-width);
+  margin: 0 auto;
+  padding: 55px;
+  background: var(--surface-blue);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+
+.robotics-contact .section-label {
+  color: var(--accent);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 15px;
+}
+
+.robotics-contact h2 {
+  color: var(--text);
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 800;
+  letter-spacing: -0.045em;
+  margin-bottom: 12px;
+}
+
+.robotics-contact-location {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  margin-bottom: 32px;
+  line-height: 1.7;
+}
+
+.robotics-socials {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.robotics-socials a {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 18px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 30px;
+  color: var(--text);
+  font-size: 0.88rem;
+  font-weight: 650;
+  text-decoration: none;
+  transition:
+    transform 0.25s ease,
+    background 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.robotics-socials a:hover {
+  transform: translateY(-3px);
+  background: var(--surface-alt);
+  border-color: var(--blue-deep);
+}
+
+.robotics-socials a span {
+  color: var(--accent);
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+  .robotics-contact {
+    padding: 55px var(--page-padding);
+  }
+
+  .robotics-contact-inner {
+    padding: 32px 22px;
+  }
+
+  .robotics-socials {
+    gap: 9px;
+  }
+
+  .robotics-socials a {
+    padding: 10px 14px;
+    font-size: 0.82rem;
+  }
+}

@@ -1,0 +1,169 @@
+
+.robotics-hero {
+  width: 100%;
+  padding: 100px var(--page-padding) 80px;
+}
+
+.robotics-hero-inner {
+  width: 100%;
+  max-width: var(--content-width);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 64px;
+}
+
+/* Hero introduction */
+
+.robotics-hero-content {
+  max-width: 620px;
+}
+
+.robotics-hero .section-label {
+  color: var(--accent);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+
+.robotics-hero h1 {
+  color: var(--text);
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(2.8rem, 5vw, 4.6rem);
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -0.055em;
+  margin-bottom: 28px;
+}
+
+.robotics-hero h1 span {
+  display: block;
+  color: var(--blue-deep);
+}
+
+.robotics-lead {
+  color: var(--text);
+  font-size: 1.12rem;
+  line-height: 1.8;
+  margin-bottom: 18px;
+}
+
+.robotics-description {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+.robotics-hero-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--text);
+  font-weight: 700;
+  text-decoration: none;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--accent);
+  transition: gap 0.25s ease, color 0.25s ease;
+}
+
+.robotics-hero-link:hover {
+  gap: 18px;
+  color: var(--accent);
+}
+
+/* Study areas */
+
+.robotics-topics {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 32px;
+  box-shadow: var(--shadow);
+}
+
+.robotics-topic-list {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 28px;
+}
+
+.robotics-topic-list a {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  align-items: center;
+  gap: 14px;
+  padding: 13px 15px;
+  border-radius: var(--radius-sm);
+  color: var(--text);
+  text-decoration: none;
+  background: var(--surface-alt);
+  transition:
+    transform 0.25s ease,
+    background 0.25s ease;
+}
+
+.robotics-topic-list a:hover {
+  background: var(--surface-blue);
+  transform: translateX(5px);
+}
+
+.robotics-topic-code {
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.robotics-course-note {
+  padding-top: 22px;
+  border-top: 1px solid var(--border);
+  color: var(--text-muted);
+  font-size: 0.84rem;
+  line-height: 1.8;
+}
+
+.robotics-course-note strong {
+  color: var(--text);
+}
+
+/* Responsive */
+
+@media (max-width: 850px) {
+  .robotics-hero {
+    padding-top: 70px;
+  }
+
+  .robotics-hero-inner {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+
+  .robotics-hero-content {
+    max-width: 700px;
+  }
+}
+
+@media (max-width: 500px) {
+  .robotics-hero {
+    padding-top: 55px;
+    padding-bottom: 55px;
+  }
+
+  .robotics-topics {
+    padding: 22px 18px;
+  }
+
+  .robotics-topic-list a {
+    grid-template-columns: 1fr auto auto;
+    gap: 8px;
+    padding: 12px 10px;
+    font-size: 0.85rem;
+  }
+
+  .robotics-topic-code {
+    font-size: 0.7rem;
+  }
+}
