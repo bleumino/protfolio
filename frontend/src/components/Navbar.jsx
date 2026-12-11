@@ -29,7 +29,7 @@ function Navbar({ page = 'home' }) {
   ]
 
   const roboticsLinks = [
-    { label: 'Portfolio', href: '/#home' },
+    { label: 'Portfolio', href: `${import.meta.env.BASE_URL}#home` },
     { label: 'Resources', href: '#study-resources' },
     { label: 'Additional Resources', href: '#other-resources' },
     { label: 'Contact', href: '#contact' },
@@ -47,7 +47,7 @@ function Navbar({ page = 'home' }) {
       <div className="navbar-inner">
         <a
           className="navbar-brand"
-          href={isRobotics ? '/#home' : '#home'}
+          href={isRobotics ? `${import.meta.env.BASE_URL}#home` : '#home'}
         >
          Nghia Duc Tran<span>.</span>
         </a>
