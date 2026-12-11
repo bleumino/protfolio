@@ -25,7 +25,7 @@ function Navbar({ page = 'home' }) {
     { label: 'Skills', href: '#skills' },
     { label: 'Education', href: '#education' },
     { label: 'About', href: '#about' },
-    { label: 'Robotics', href: '/robotics.html' },
+    { label: 'Robotics', href: `${import.meta.env.BASE_URL}robotics.html` },
   ]
 
   const roboticsLinks = [
